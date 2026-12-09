@@ -1,0 +1,7 @@
+﻿  intel_driver.cpp
+  main.cpp
+  kdmapper.cpp
+  portable_executable.cpp
+  service.cpp
+  utils.cpp
+  kdmapper.vcxproj -> C:\Users\fedoryaica\Desktop\kdmapper-master\x64\lib\kdmapper_lib-Release.lib

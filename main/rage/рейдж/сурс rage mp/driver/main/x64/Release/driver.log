@@ -1,0 +1,6 @@
+﻿  Building 'driver' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  driver.cpp
+  driver.vcxproj -> C:\Users\SystemX\Desktop\3G3L\driver\main\x64\Release\driver.sys
+  Driver is 'Universal'.
+  DrvCat task was skipped as there was no catalog file to process
+  
